@@ -30,7 +30,7 @@ dependencies {
     testImplementation platform('org.testcontainers:testcontainers-bom:2.0.3')
     testImplementation 'org.testcontainers:testcontainers-postgresql'
     testImplementation 'org.testcontainers:testcontainers-kafka'
-    testImplementation 'org.awaitility:awaitility:4.3.0'
+    testImplementation 'org.awaitility:awaitility:4.4.1'
 }
 
 java {
